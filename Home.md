@@ -11,3 +11,5 @@ Schedule Cloud Function by cron: https://firebase.googleblog.com/2019/04/schedul
 Embed ffmpeg into Cloud Function: https://codepen.io/positlabs/post/ffmpeg-in-google-cloud-functions
 
 Discussion about tilesize in mapbox, [512 vs 256](https://blog.mapbox.com/512-map-tiles-cb5bfd6e72ba)
+
+Read/write cloud storage [using node api](https://github.com/googleapis/nodejs-storage/blob/master/samples/files.js)
