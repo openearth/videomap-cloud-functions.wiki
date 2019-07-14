@@ -1,0 +1,9 @@
+### Cloud functions
+
+1. Export video map tiles (submit exports)​
+2. Monitor and update status (update status)​
+3. Encode video (ffmpeg)​
+
+### Links
+
+Schedule Cloud Function by cron: https://firebase.googleblog.com/2019/04/schedule-cloud-functions-firebase-cron.html
