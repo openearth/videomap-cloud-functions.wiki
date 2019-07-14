@@ -7,3 +7,4 @@
 ### Links
 
 Schedule Cloud Function by cron: https://firebase.googleblog.com/2019/04/schedule-cloud-functions-firebase-cron.html
+Embed ffmpeg into Cloud Function: https://codepen.io/positlabs/post/ffmpeg-in-google-cloud-functions
